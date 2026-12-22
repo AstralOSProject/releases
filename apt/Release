@@ -1,21 +1,21 @@
 Codename: origin
-Date: Tue, 22 Dec 2026 19:42:43 +0000
+Date: Tue, 22 Dec 2026 20:00:18 +0000
 Label: AstralOS
 Origin: AstralOS
 Suite: origin
 MD5Sum:
- 6822044d6c37c3338674f80157206408              769 Packages
- 7374a5f8c4b12d9ef40aa68e3a2fcf53              528 Packages.gz
- 0a9eb46e5d5fbc740cace9203df39834              102 Release
+ 4833b3c733d9db2107ed31d7205cc3b1              769 Packages
+ 86620c6414c714790472733d5de26371              526 Packages.gz
+ e10b2b645d2e5978116fefc07533d441              102 Release
 SHA1:
- 4f722e0c3990a3b740a5295b639705cebf4a8368              769 Packages
- 36b6c225f7c1a2fbdd092377f799d05276efad02              528 Packages.gz
- 80cedcff4ff692e1b8d2f87f2c32e47f7ce2cf4c              102 Release
+ 9e4beb60a4e197b531129ea091b54d62f396ec1b              769 Packages
+ dd4f66a93f28de5314d0caff5a68c5f1f502c35e              526 Packages.gz
+ 4274136fbef61ae95f6762b1d962b84fe4ad2f4f              102 Release
 SHA256:
- 8c8db494aa7dbac90454f78e72e2559b1887804cfcf53c417f7a12deb32d60a1              769 Packages
- 48812c9f5acb65fb7822c6e57018e765e276efd0453d9a44160236632840d86c              528 Packages.gz
- a15b31aab0a50cc4444ce1ca6b79dcd4646ecfc2aa9da298484a148b25387162              102 Release
+ 74f78a572f7aaa9828aad71ef597682e6110e9ae0fdd1e58133cfd2cb6d57a5f              769 Packages
+ d10bfcf06f03f31fc036cbc02e52a8b93eee41b88e65d1e4dab6a788b93bc8cf              526 Packages.gz
+ 5ee2ba51d3bc649199d8147fcf098e3c22cf4be84ec297176c17dc2df252e2c3              102 Release
 SHA512:
- e8d19a086a24c2e7e53318afcd1ae3452e2e3ca3ed92167c9dbba46434121cf11bac9d04baa6ccfe2b4acaa2dcd791d308ec5d971177e91015dbf3bd023ffd22              769 Packages
- bf09baef5cb0b8102a30532c6f717e4673c8d61f09d77304217607db1983cfff8c447cb44750988182d5369dc7f959930c33291577dd74dfc6c876faaa0a3779              528 Packages.gz
- 8d8cf6c56f9148ac27e2821cf466b22b557f9b4387e7c032d8505b9c70a78d10d4a69eef8f389ff0a622e4e2a0c464733dd2ba5af6982dba0e45ddb38dc313df              102 Release
+ 6c9c6c8513f28ca4205c3939f4b961efb64e9b641566c3f01cbf431c3c255a78b453cc829b2324be1819b00df6ab23fb75f295747c8e70651b3295be78fa1ab3              769 Packages
+ f55325844bc99891c8b7fe2613467ad8e382198980dfae97e00f6d0524d00edc6129d110128a1845271b246e402553ea528dfa19d6902473e44b633261a27944              526 Packages.gz
+ e3c80b9022b40a5cc545f714568bcac4683c07a757b131a3268a2f493429570f1d24b2a454beb32e9ceae6de2529d1c352c3857ddeea7848811eb8c553bbb704              102 Release

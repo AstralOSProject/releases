@@ -1,14 +1,14 @@
 Package: astralos-desktop
-Version: 1~rc2-2
+Version: 1~rc2-3
 Architecture: all
 Maintainer: AstralOS Project <maintainers@astralos.example>
 Depends: gjs, libglib2.0-bin, dconf-cli, desktop-file-utils, hicolor-icon-theme
 Recommends: plymouth
-Filename: ./astralos-desktop_1~rc2-2_all.deb
-Size: 28731320
-MD5sum: d266c8b2516d20dfc36b3e002f9981b2
-SHA1: c46b7431351f29592d6c730f599ad49b35e2a6ce
-SHA256: 7c779701c5d74de8e627822ef4854f4534ae88a3ae6fc8955b21c94e82e6f77c
+Filename: ./astralos-desktop_1~rc2-3_all.deb
+Size: 28732412
+MD5sum: 7f41d4877ffae8c3e56efe56b6054856
+SHA1: f6c5bea5dd9dcfaa3363a466bc0ac488b876ac61
+SHA256: 14ae6e60529d28d4b2810a328fa3227e352863dff04bdbfe8628a17fdbaec5a4
 Section: metapackages
 Priority: optional
 Description: AstralOS desktop layer
