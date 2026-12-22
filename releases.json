@@ -1,0 +1,10 @@
+{
+  "releases": {
+    "origin": {
+      "version": "1 RC2",
+      "name": "Origin",
+      "debian": "trixie"
+    }
+  },
+  "upgrades": {}
+}
