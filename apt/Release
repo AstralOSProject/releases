@@ -1,0 +1,21 @@
+Codename: origin
+Date: Tue, 22 Dec 2026 19:33:25 +0000
+Label: AstralOS
+Origin: AstralOS
+Suite: origin
+MD5Sum:
+ 73509aead8801bed897bca1040480706              769 Packages
+ 100deae1837708b76c27e4fc0764b95b              528 Packages.gz
+ 971a66e74c2dfcd93301338a428ffa8d              102 Release
+SHA1:
+ 10006d54c88ef2c19531e3b1a02becf09225ff61              769 Packages
+ 3927d958f457514a562c5f59c7182739ebeb09f1              528 Packages.gz
+ ad9233dcec5f96c64b7dea28563e6ffc8065a885              102 Release
+SHA256:
+ f29aa6ffec29417657027deee449119115be514fbddf5487b444663c4852e4d3              769 Packages
+ 4c647734fff5cb89ea988a6c769eef52ad9e0df4f9676a88a6447755921db1f4              528 Packages.gz
+ 516a19e8e54c6119d8add12a60bb565ee54a3751887506b290a75cb4da92853e              102 Release
+SHA512:
+ 521072b7b8941d2fcbf67133aef8745b1a07884c8abcb39c7e2cb369afcc6d9d01e226720a6d5db23dc8a73b433c8711f50a782638a3669f4fcdc6228c51d630              769 Packages
+ eb1c09e23c05166600b29a21ff7b618cbe5178dabc70bf57b8478d9d0f2c9ebc4f14deeba0f9f2d3401ec6479d749c9ac7446b6cb172a27a824f783b9a4706e6              528 Packages.gz
+ daace437e8bb2b8dda99a6da836633a90069ae9a4a9f2995b98a97b5899afd50d643ad6fea01cfe38c052a97e1c0d1620a718c541411956adf34822a5262c91a              102 Release

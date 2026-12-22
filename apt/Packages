@@ -1,0 +1,19 @@
+Package: astralos-desktop
+Version: 1~rc2-1
+Architecture: all
+Maintainer: AstralOS Project <maintainers@astralos.example>
+Depends: gjs, libglib2.0-bin, dconf-cli, desktop-file-utils, hicolor-icon-theme
+Recommends: plymouth
+Filename: ./astralos-desktop_1~rc2-1_all.deb
+Size: 28731216
+MD5sum: 1e77b8a911a0351646b74809fd13d520
+SHA1: f33dc7fe589ea9d5285603e07e412c998baa8af3
+SHA256: f6eca0b656e443290c3c592349c069323d5c54ca7d5f04d51f811379b3af77a7
+Section: metapackages
+Priority: optional
+Description: AstralOS desktop layer
+ Branding, default settings, icons and the Astral applications for
+ AstralOS. Installs files the Debian packages do not own directly and
+ copies shared-path overrides (logos, app icons, avatar) into place from
+ /usr/share/astralos-layer/overrides.
+
