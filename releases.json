@@ -6,10 +6,5 @@
       "debian": "trixie"
     }
   },
-  "upgrades": {
-    "origin": {
-      "to": "origin",
-      "min_free_gb": 10
-    }
-  }
+  "upgrades": {}
 }
