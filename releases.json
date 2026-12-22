@@ -9,16 +9,7 @@
   "upgrades": {
     "origin": {
       "to": "origin",
-      "min_free_gb": 10,
-      "iso": {
-        "parts": [
-          "https://github.com/AstralOSProject/releases/releases/download/v1-rc2/astralos-1-rc2-origin.iso.001",
-          "https://github.com/AstralOSProject/releases/releases/download/v1-rc2/astralos-1-rc2-origin.iso.002"
-        ],
-        "sha256": "5b0a042f667cf579bc06b5fe668e4381722b6d52b5a67115db9dbb99d1409c4b",
-        "size": 2779578368,
-        "filename": "astralos-1-rc2-origin.iso"
-      }
+      "min_free_gb": 10
     }
   }
 }
