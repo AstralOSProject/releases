@@ -1,21 +1,21 @@
 Codename: hummingbird
-Date: Wed, 23 Dec 2026 17:14:56 +0000
+Date: Wed, 23 Dec 2026 20:31:09 +0000
 Label: AstralOS
 Origin: AstralOS
 Suite: hummingbird
 MD5Sum:
- f6c7ecfd7f44632dddb16ffdc468f749             4662 Packages
- cac181daad91d909d44af348ae8e3ed1             2103 Packages.gz
- 1c8afab23b93e004bd2694eae5dacc89              112 Release
+ 4ee3fb05b3d245daa5845a33d959b875             4672 Packages
+ 8980996986bfb15b287a2d3a298be69a             2110 Packages.gz
+ 6536519692919ec97bedd09267e15405              112 Release
 SHA1:
- 469a95f5a32e6bb4ade802163d69a8693bb2483a             4662 Packages
- 9ee9bd0805c253454d340f74ebe5669e3cf877c2             2103 Packages.gz
- 42d0fa584dcff2dd99ef4dd9edab93bafa333560              112 Release
+ 24b8c612f298ac2e9d409d378a66d8b9c787b3ea             4672 Packages
+ 5306af184e90878fb95d79ac9e2d86a06e61c51e             2110 Packages.gz
+ 3b3dffa1427e9b572d4f66916dea61c47eaf843d              112 Release
 SHA256:
- 6ce2e13473f011ba035c1e6c813f92ffd5d85c97e9ecdfd4d0060c9669517b53             4662 Packages
- 476bc6863ccc9ecd5cec64aef79bee3657a2af27f70f379a7f6836d522d47b06             2103 Packages.gz
- 988c4568eac361ad78d7d250ea3dc02aee72228b2563d1f6bf15f82591ed4095              112 Release
+ 5aed9e5a133ac87aabce11d14cdf0a0a132f4402fc1569a5fab68dd2300a9cce             4672 Packages
+ cd348ffe8641fd7e94c1f99b1391d2ffe466c283be0686403f5b85ba676067fa             2110 Packages.gz
+ dc397f653516eae56f032a8953c25f85476bc3bd69dfcf700fbcab87ba5fd61e              112 Release
 SHA512:
- 8518a7c4c316f4cce742012e73897dca97a8228ee288a48dc47bf17dc10b81a73c8cb5563191edfd32705b3749eeeefe7f5d8b9619f965e87f883dae2e4e7bca             4662 Packages
- 6f88eb5cd835c0921a314b4765ebe2dc3664dcafbd7c4b96a1852ac29a3c7fd9272bf64a9cadaea9586db5746ab0a7920295df94da8c9d2104552fcc839f60bb             2103 Packages.gz
- 6243af852b475cde210da8a3fa0d5bb2681b81b518e4110ae3b23b01a6f6bb7b0d2112fee8968050fad89d3df0b3d31e718f8b06fb7648638913bc2233dc4b21              112 Release
+ b274bcef8b1e8ba5fabce8360403b058254fe89f66157ca7585b9a2d3ab39348f39255bc113a985303a475383ea76354ad560021fcd3ef69af07a83f2a8dca38             4672 Packages
+ ce4e6d95bed193c4de600cc25b04265377ada6b13c4ac2c8f0f4e44a53aee9a1cef6a56a237a5b23055d27bc5fb6f818cd8db9fd223e86080d90dd210b3d6b68             2110 Packages.gz
+ d194f78d4052beb59c3affa900f081e6aaa486bcac86372e741a5dba851c04ac63840094931d6364bddb500617494887777924f429340f182127472ced3652ca              112 Release
