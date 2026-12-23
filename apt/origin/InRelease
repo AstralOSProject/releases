@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Codename: origin
+Date: Wed, 23 Dec 2026 17:14:56 +0000
+Label: AstralOS
+Origin: AstralOS
+Suite: origin
+MD5Sum:
+ 4833b3c733d9db2107ed31d7205cc3b1              769 Packages
+ a5950086880288786a088e4bddfa3c69              526 Packages.gz
+ 4c6f8c4490b30a5763ff3b054e765941              102 Release
+SHA1:
+ 9e4beb60a4e197b531129ea091b54d62f396ec1b              769 Packages
+ aa14502311d5a15b661ab9729585daeb81fcb1c0              526 Packages.gz
+ cb14a5935f7b40f8a6e376a0784a19a943588eb3              102 Release
+SHA256:
+ 74f78a572f7aaa9828aad71ef597682e6110e9ae0fdd1e58133cfd2cb6d57a5f              769 Packages
+ e24f2f7d2d9d24a169dd0bdd1d063fa847252f8060ba258a2313a1ea1e8df21c              526 Packages.gz
+ d868e59c1c77b9d4c4624f923d09dff34a52f72062bc7ca9147b698e8c2021bc              102 Release
+SHA512:
+ 6c9c6c8513f28ca4205c3939f4b961efb64e9b641566c3f01cbf431c3c255a78b453cc829b2324be1819b00df6ab23fb75f295747c8e70651b3295be78fa1ab3              769 Packages
+ 8cdfb3dd721353e8dbf6ab921a691d1057f8cef5590ce221703274156cca7a845eb89fdbeb31adc4c218236759594ee9ee30b49373c1fdecb7857718d75895bc              526 Packages.gz
+ e6296e6fabc6c5effb1dbae8daedfc4b90811ac66136eceb5ea608422bf4f77d886defe722210a91a6d8790abf6fbcbc226112302271d7497b61baaee8d8b7fa              102 Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSQm3fQUYKde6TXhUOdGtEjnneYuQUCaywBkAAKCRCdGtEjnneY
+ua/QAQDnpIbqziMJ8BEOGZqNVwe3cW1uWeq0IyPfVFJOECe6bAD/Qf/kjziCeaxv
+CQHZmFJadWiEoaZrRQxymT8d9yW3WwQ=
+=F10X
+-----END PGP SIGNATURE-----

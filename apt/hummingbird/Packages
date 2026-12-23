@@ -1,0 +1,64 @@
+Package: astralos-desktop
+Version: 1~rc2-3
+Architecture: all
+Maintainer: AstralOS Project <maintainers@astralos.example>
+Depends: gjs, libglib2.0-bin, dconf-cli, desktop-file-utils, hicolor-icon-theme
+Recommends: plymouth
+Filename: ./astralos-desktop_1~rc2-3_all.deb
+Size: 28732412
+MD5sum: 7f41d4877ffae8c3e56efe56b6054856
+SHA1: f6c5bea5dd9dcfaa3363a466bc0ac488b876ac61
+SHA256: 14ae6e60529d28d4b2810a328fa3227e352863dff04bdbfe8628a17fdbaec5a4
+Section: metapackages
+Priority: optional
+Description: AstralOS desktop layer
+ Branding, default settings, icons and the Astral applications for
+ AstralOS. Installs files the Debian packages do not own directly and
+ copies shared-path overrides (logos, app icons, avatar) into place from
+ /usr/share/astralos-layer/overrides.
+
+Package: gnome-control-center
+Version: 1:51.1-2astral1
+Architecture: amd64
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 5150
+Depends: accountsservice (>= 26.27.3), colord, desktop-base, desktop-file-utils, gnome-control-center-data (<< 1:52~), gnome-control-center-data (>= 1:51.1-2astral1), gnome-desktop3-data, gnome-online-accounts (>= 3.51.0), gnome-settings-daemon (>= 48~rc), gsettings-desktop-schemas (>= 51~beta), heif-gdk-pixbuf, heif-thumbnailer, libjxl-gdk-pixbuf, mutter-common (>= 47), tecla, upower, webp-pixbuf-loader, libaccountsservice1 (>= 26.27.3), libadwaita-1-0 (>= 1.8~alpha), libc6 (>= 2.38), libcairo2 (>= 1.2.4), libcolord-gtk4-1t64 (>= 0.1.24), libcolord2 (>= 1.4.3), libcups2t64 (>= 1.7.0), libepoxy0 (>= 1.0), libfontconfig1 (>= 2.12.6), libgcr-4-4 (>= 3.8.0), libgdk-pixbuf-2.0-0 (>= 2.30.1), libglib2.0-0t64 (>= 2.83.0), libgnome-bg-4-2t64 (>= 51~alpha), libgnome-bluetooth-ui-3.0-13 (>= 42~beta), libgnome-desktop-4-2t64 (>= 51~alpha), libgnome-qr-gtk-4-0 (>= 51~alpha), libgnutls30t64 (>= 3.7.0), libgoa-1.0-0b (>= 3.51.0), libgoa-backend-1.0-2 (>= 3.51.0), libgraphene-1.0-0 (>= 1.5.4), libgsound0t64 (>= 1.0.1), libgtk-4-1 (>= 4.23.1), libgtop-2.0-11 (>= 2.22.3), libgudev-1.0-0 (>= 146), libibus-1.0-5 (>= 1.5.2), libjson-glib-1.0-0 (>= 1.5.2), libkrb5-3 (>= 1.8+dfsg), libmalcontent-0-0 (>= 0.13), libmm-glib0 (>= 1.16.6), libnm0 (>= 1.52.0), libnma-gtk4-0 (>= 1.8.34), libpango-1.0-0 (>= 1.37.2), libpolkit-gobject-1-0 (>= 0.99), libpulse-mainloop-glib0 (>= 0.99.1), libpulse0 (>= 0.99.1), libpwquality1 (>= 1.1.0), libsecret-1-0 (>= 0.7), libsmbclient0 (>= 2:4.0.3+dfsg1), libsoup-3.0-0 (>= 3.0.3), libudisks2-0 (>= 2.0.0), libupower-glib3 (>= 1.90.6), libwacom9 (>= 2.0.0), libwayland-client0 (>= 1.20.0), libx11-6, libxml2-16 (>= 2.14.1)
+Recommends: cracklib-runtime, cups-pk-helper, fwupd, gnome-bluetooth-sendto, gnome-remote-desktop (>= 47), gnome-user-docs, gnome-user-share, iso-codes, libcanberra-pulse, libnss-myhostname, libspa-0.2-bluetooth | pulseaudio-module-bluetooth, malcontent-gui, mobile-broadband-provider-info, nm-connection-editor | network-manager-gnome (<< 1.36.0-3~), polkitd, power-profiles-daemon, realmd, rygel | rygel-tracker, system-config-printer-common
+Suggests: gnome-software | gnome-packagekit, gstreamer1.0-plugins-good
+Breaks: gnome-shell (<< 49)
+Filename: ./gnome-control-center_51.1-2astral1_amd64.deb
+Size: 1954300
+MD5sum: e456372688135564695f463c353e580f
+SHA1: ea9035aef6fefc1b79ada44a6a98a43c2c5bcfe5
+SHA256: 44f54f628c5f204f3032e16bc15eec6299cc40d461d48dd7f2e71c7304d40e88
+Section: gnome
+Priority: optional
+Description: utilities to configure the GNOME desktop
+ This package contains configuration applets for the GNOME desktop,
+ allowing to set accessibility configuration, desktop fonts, keyboard
+ and mouse properties, sound setup, desktop theme and background, user
+ interface properties, screen resolution, and other GNOME parameters.
+ .
+ It also contains a front end to these applets, which can also be
+ accessed with the GNOME panel or the Nautilus file manager.
+Commands: gnome-control-center
+
+Package: gnome-control-center-data
+Source: gnome-control-center
+Version: 1:51.1-2astral1
+Architecture: all
+Maintainer: Debian GNOME Maintainers <pkg-gnome-maintainers@lists.alioth.debian.org>
+Installed-Size: 19678
+Depends: dconf-gsettings-backend | gsettings-backend
+Filename: ./gnome-control-center-data_51.1-2astral1_all.deb
+Size: 3902956
+MD5sum: e5ca580c0343c37cf2093246d0555744
+SHA1: 66ecff363c36c669be0adbbcdef120785ad480f1
+SHA256: b2c5f5661d615a4b5efa83fbdf40bb5db08226a71dbd30de473971acdc9f085b
+Section: gnome
+Priority: optional
+Multi-Arch: foreign
+Description: configuration applets for GNOME - data files
+ This package contains data files (icons, pixmaps, locales files) needed by
+ the configuration applets in the gnome-control-center package.
+

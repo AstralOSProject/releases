@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Codename: hummingbird
+Date: Wed, 23 Dec 2026 17:14:56 +0000
+Label: AstralOS
+Origin: AstralOS
+Suite: hummingbird
+MD5Sum:
+ f6c7ecfd7f44632dddb16ffdc468f749             4662 Packages
+ cac181daad91d909d44af348ae8e3ed1             2103 Packages.gz
+ 1c8afab23b93e004bd2694eae5dacc89              112 Release
+SHA1:
+ 469a95f5a32e6bb4ade802163d69a8693bb2483a             4662 Packages
+ 9ee9bd0805c253454d340f74ebe5669e3cf877c2             2103 Packages.gz
+ 42d0fa584dcff2dd99ef4dd9edab93bafa333560              112 Release
+SHA256:
+ 6ce2e13473f011ba035c1e6c813f92ffd5d85c97e9ecdfd4d0060c9669517b53             4662 Packages
+ 476bc6863ccc9ecd5cec64aef79bee3657a2af27f70f379a7f6836d522d47b06             2103 Packages.gz
+ 988c4568eac361ad78d7d250ea3dc02aee72228b2563d1f6bf15f82591ed4095              112 Release
+SHA512:
+ 8518a7c4c316f4cce742012e73897dca97a8228ee288a48dc47bf17dc10b81a73c8cb5563191edfd32705b3749eeeefe7f5d8b9619f965e87f883dae2e4e7bca             4662 Packages
+ 6f88eb5cd835c0921a314b4765ebe2dc3664dcafbd7c4b96a1852ac29a3c7fd9272bf64a9cadaea9586db5746ab0a7920295df94da8c9d2104552fcc839f60bb             2103 Packages.gz
+ 6243af852b475cde210da8a3fa0d5bb2681b81b518e4110ae3b23b01a6f6bb7b0d2112fee8968050fad89d3df0b3d31e718f8b06fb7648638913bc2233dc4b21              112 Release
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSQm3fQUYKde6TXhUOdGtEjnneYuQUCaywBkAAKCRCdGtEjnneY
+uUlPAQDB19nCXzbOPawbvWFam2anMuK2AVQ14x01BkqLN5CPIAD9E96uipiToVku
+97C8PEetfBc+s7wetdBRT1IKlS8ocw4=
+=O9oJ
+-----END PGP SIGNATURE-----
