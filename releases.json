@@ -1,10 +1,31 @@
 {
   "releases": {
     "origin": {
-      "version": "1.0.0.0-rc1",
+      "version": "1.0.0.0-rc2",
       "name": "Origin",
-      "debian": "trixie"
+      "debian": "trixie",
+      "changelog": [
+        "GameMode is now forced for every Wine game.",
+        "Branding lives in its own astralos-branding package.",
+        "Release metadata is now signed."
+      ]
+    },
+    "hummingbird": {
+      "version": "2",
+      "name": "Hummingbird",
+      "debian": "forky",
+      "changelog": [
+        "GNOME 51 settings port.",
+        "GameMode forced in Wine.",
+        "Branding in astralos-branding."
+      ]
     }
   },
-  "upgrades": {}
+  "upgrades": {
+    "origin": {
+      "to": "origin",
+      "min_free_gb": 10,
+      "post_hooks": ["astralos-desktop", "astralos-branding"]
+    }
+  }
 }
