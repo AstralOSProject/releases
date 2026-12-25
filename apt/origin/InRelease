@@ -2,30 +2,30 @@
 Hash: SHA512
 
 Codename: origin
-Date: Wed, 23 Dec 2026 20:31:09 +0000
+Date: Fri, 25 Dec 2026 09:25:36 +0000
 Label: AstralOS
 Origin: AstralOS
 Suite: origin
 MD5Sum:
- fbfc15fbeeaf28c59e67265c4ba967a4              779 Packages
- 3832cd2632ceecc8dc5cd1ff0b797ed8              536 Packages.gz
- b066e7f97d075674383bfa4c936bc2b2              102 Release
+ 85ec9735ec5c1b6a38de328d57150d88             1359 Packages
+ d95bf76df2a6c159a39ee9ed0eb0aac3              749 Packages.gz
+ 396d08c09dd650f0dc0327f767c0e8db              102 Release
 SHA1:
- 156c4f6082f27094c978982434727733ef4d99b4              779 Packages
- f72546c07c8e1eb21a0ed51bc07985e156ab6214              536 Packages.gz
- bb399a4f10d2bdfbd503f485188aa80fffa02965              102 Release
+ 7a04050149206c0fd5c29dbe9d62d23a63b6a7d6             1359 Packages
+ 82bd870f7ad688825ed522bdea0928c532617afe              749 Packages.gz
+ 3d7bf8461c88a9ecb3eb175aabd79885a294f043              102 Release
 SHA256:
- 76c28e246d2ae6ae6d04a928226ed2161d8dc9544163827a143549c7eccc1b70              779 Packages
- 59bfa305c9a77ea99b85dde6498606d6aa49a8703f9a38e930afabc72c6d9018              536 Packages.gz
- ebfd76c3bfa64ca569c66d2568fb4ca426e5c9873f840e71551edb6c1efddb42              102 Release
+ f4572213ccce2d72ac8b63a96bd93c1ff2cf5f2691df01614db966bcb8c4bf37             1359 Packages
+ d6b67ed47de5bb78b65b53f7aeee0a328d203ffe25599da8f384083a5e59e9f1              749 Packages.gz
+ 3270896f852e4ef0c5484f7543c5728b3c2bee85e303d93245e131cbdac422f3              102 Release
 SHA512:
- d983920240d56c3cf18ce96bf775d123d995fb7cae65017a659591e2aeb69a08f2cfb629e9af3d32bcd6d8cc149b723254980a28158d1bf655ca1b27a5cad414              779 Packages
- 36fd9cc9fd81a3b88d26df13fe1085bf476a431da8414e9b7381a37ff96b485598741980ab94b8db4213dc19172c2860e9c5aade006b99673a0377d34ebc5456              536 Packages.gz
- 741b301e368d1376d40b43aa90839103daac367922a72494b544fa8f8e8a41471ff316e32b79ff869f4c07feacbb0dfc34c768d34bb1b75753591c7c699d676e              102 Release
+ dcb6f5f3e84bfa8f6fd26b88b41e706a6d06dcd4e7eb5ab697f981f754c524b99d195e4b5b4a32f2bc069aa0506f8f29197c5da067187ec5c30654b1619efed5             1359 Packages
+ 74470839c95ac93c92fb93dbe91c0bf8221011324f450ef3b910cd6d7aaec3eba8e11294c020f80aa1e8ad38768bb5885e94dce0547838cbffd2f97533d6379f              749 Packages.gz
+ 38a83b404f482482f12b364b475dc7635663f3922527199768a239e8379a2f742a7675f62547b5d3c7eea33904759805c428e7658d5c32ba9617f3810c95893b              102 Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSQm3fQUYKde6TXhUOdGtEjnneYuQUCaywvjQAKCRCdGtEjnneY
-uY9DAPwITGHH9z1vUSUj7A/amYM4prLhy3vcmpeU2AVN6AdG/AEAh79CRvNWLO2Y
-sq4de5epxae6ch/7cmvvsQDZ88rsuwE=
-=hDO5
+iHUEARYKAB0WIQSQm3fQUYKde6TXhUOdGtEjnneYuQUCay42kAAKCRCdGtEjnneY
+uYIHAP47hLc6YOC520DI2JfTbrcCWZoKtL/jGI+H25XPKVXl/gEAjiH3cqkQBx/X
+59s7oDdsPyR43Nm8HMaPLE+CmArDlgA=
+=6nzP
 -----END PGP SIGNATURE-----

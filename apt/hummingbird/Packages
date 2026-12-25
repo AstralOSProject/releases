@@ -1,14 +1,30 @@
+Package: astralos-branding
+Version: 1~rc2-1
+Architecture: all
+Maintainer: AstralOS Project <maintainers@astralos.example>
+Depends: plymouth
+Filename: ./astralos-branding_1~rc2-1_all.deb
+Size: 24661644
+MD5sum: 6fb85e0bb936ced9300102f736315765
+SHA1: c67f1c6a12de9a26025118f9defd25caa14f9fb2
+SHA256: c33edf36a052ad95d198a69461e7cb8f243edc1b95fb43740a5cf9ca361f4b08
+Section: misc
+Priority: optional
+Description: AstralOS branding
+ Visual identity for AstralOS: logos, wallpapers, Plymouth theme.
+ Reinstalled by the release updater so branding survives an upgrade.
+
 Package: astralos-desktop
 Version: 1~rc2-4
 Architecture: all
 Maintainer: AstralOS Project <maintainers@astralos.example>
-Depends: gjs, libglib2.0-bin, dconf-cli, desktop-file-utils, hicolor-icon-theme, gamemode
+Depends: gjs, libglib2.0-bin, dconf-cli, desktop-file-utils, hicolor-icon-theme, gamemode, astralos-branding
 Recommends: plymouth
 Filename: ./astralos-desktop_1~rc2-4_all.deb
-Size: 28731772
-MD5sum: b97f0711816a3da86d1fdc5b9fc1a243
-SHA1: 30af5aa07eb50a3350d1a67b0ed028d9ecd868d4
-SHA256: 6b95d7e94033538d1f70302740be9aa121b35f01782b7970236c95785bd0f8bf
+Size: 4156164
+MD5sum: 94b17caabe9844be4a5866f1ca0fc54a
+SHA1: 05bffca44e6f9cb7074820e48a5c40cdd1bee193
+SHA256: d919692da6e07c4e7ec54385068949db194ac49ea57532fd7a34c04d70703260
 Section: metapackages
 Priority: optional
 Description: AstralOS desktop layer
