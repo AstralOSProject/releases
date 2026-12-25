@@ -2,30 +2,30 @@
 Hash: SHA512
 
 Codename: hummingbird
-Date: Fri, 25 Dec 2026 09:25:36 +0000
+Date: Fri, 25 Dec 2026 14:40:39 +0000
 Label: AstralOS
 Origin: AstralOS
 Suite: hummingbird
 MD5Sum:
- 269b11d30e96c61c3d2994eb2761bc2e             5252 Packages
- e19b3069e6129bfd52d662465d9a3661             2324 Packages.gz
- 4ed2f00a97610c08fce26fe77d203c1e              112 Release
+ 9810a49daaccce31a2fe56ef3bc4e0da             5252 Packages
+ 9b63757defc685d39d61c10f20ce4bc0             2322 Packages.gz
+ c2dc38c54f4b7c07f32074a3c38f47e7              112 Release
 SHA1:
- 6029d688afdbbc709a175457d14fe1c0a91114eb             5252 Packages
- 070c50dddeda23618fc82def626b0159a2f621cf             2324 Packages.gz
- 792be06c7eb85e1172431014da67a8e501497aae              112 Release
+ 68fa248fc4a3e1edb65840694523734962975f15             5252 Packages
+ 0fd5be261d93aa3b3a63b289f1fe441bc4d5789c             2322 Packages.gz
+ 10867b69a6da42ac0ab5f4b15b3c78dcd140c218              112 Release
 SHA256:
- 33e1468429f83e016e0a94f665541bdc511ad4dadd18359d6b7002516e2bd5ea             5252 Packages
- 94b7805eac8fe63ff1b876cdb22c1895041d740a8e6bc57f6f077f7a70ffea07             2324 Packages.gz
- 9261937e0dd067a2d7a12d8e6ddebcee04d7341e5cb690464d9b950a6e551f31              112 Release
+ 6f2295e53150035897b29c1e45382ecce3b6dd62a1ad53c6e71433052bb51b44             5252 Packages
+ d70adb6732eb56bcde8851eea55510826c3446c2fbf9d2700b8000561f4c8ff2             2322 Packages.gz
+ 9a8dc86ec1ff3e8d0bd04ac9bfbb0fdceaa8a997cd08b349d4ccc2e4fff44e4d              112 Release
 SHA512:
- a04f7b8d62930180599ede71e89863815c0ebdbaa197d4136eaadd6f3dca9f7fcf7057091658ef355a2d1fe1cee4702366fa5048bf3a95a340b2da27475780bc             5252 Packages
- c2b8caf19b3ed11447dc30599a7c6ae844b92db419644d289dbe89390485f60a0e79a4069d10510041df6f9a32e84380fe5c42a0f14260e16d53d45927e9a1a0             2324 Packages.gz
- bc6093eda58249d53520a2afbd66cbdef85e070454eafff676c5559c9fbc293ad4ce0c85abd28abb11d08db491d3204e0728de896f8c70697903e1e4161bc48c              112 Release
+ 11f89e5d2b7a8b820a437b434571f84273458018e6e2995fd6a72f44bd04420928038dffe74d6ea33a473b69da660faeeacd3ce58ea79b6a103f58be9fcc53d5             5252 Packages
+ a3e784e5bf948ae74c9fb88a813a39bab51bc093bea637c23075858499375d77808b5e95d9b918b199b26e3d7e4eb6cd9ac907ce54a4e0c4469eb86cff22aff2             2322 Packages.gz
+ 2424483014e36c09086f2654c61c026fda29ecdaec9a8ac21821b791bdc5512fc5a3ac76fd1a0df3b763461aa680c8c6f44f132e946a2e80463ce8a4a2641b52              112 Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQSQm3fQUYKde6TXhUOdGtEjnneYuQUCay42kAAKCRCdGtEjnneY
-uRkXAP4gJHhSczKKOcQf0C3KVjYl9GtY7zzQDFfutiuQaLMkDwD+OvnejqlPaua2
-BxwHLZShLw/c+oFQ9QHsl37Iw2h6QwM=
-=/nUG
+iHUEARYKAB0WIQSQm3fQUYKde6TXhUOdGtEjnneYuQUCay6AaAAKCRCdGtEjnneY
+ud+aAP0YsOjEhGQBsGo/Fl7kn680GZY2c22uCh8T2GPkqfW3nwD9G8XhkgnIJPBq
+isgZ3mi9ySNHefifKoUhek19LgnZ9QQ=
+=d3T9
 -----END PGP SIGNATURE-----

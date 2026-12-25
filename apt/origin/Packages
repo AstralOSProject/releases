@@ -15,16 +15,16 @@ Description: AstralOS branding
  Reinstalled by the release updater so branding survives an upgrade.
 
 Package: astralos-desktop
-Version: 1~rc2-4
+Version: 1~rc2-5
 Architecture: all
 Maintainer: AstralOS Project <maintainers@astralos.example>
 Depends: gjs, libglib2.0-bin, dconf-cli, desktop-file-utils, hicolor-icon-theme, gamemode, astralos-branding
 Recommends: plymouth
-Filename: ./astralos-desktop_1~rc2-4_all.deb
-Size: 4156084
-MD5sum: eaca51c13611d529a2cae152551ece14
-SHA1: 5e686bc39901dd208a5a9fd131811fa04f380e50
-SHA256: f91ddac3c912fa8b575b53640cf43a56f99b1e77e0de04bf96bddd737bfdcb31
+Filename: ./astralos-desktop_1~rc2-5_all.deb
+Size: 4182656
+MD5sum: 3ffea7373f778249b94e12770cbacdf1
+SHA1: c9b3608c9705b7e43ec8105b9f578cab0990ec80
+SHA256: 50ad70b4d4547c296a7a9fffdeb5c63a95ecdf789f3b7a8643deb1c775d43c8e
 Section: metapackages
 Priority: optional
 Description: AstralOS desktop layer
